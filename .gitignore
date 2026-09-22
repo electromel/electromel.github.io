@@ -1,0 +1,4 @@
+# Ne jamais publier de cle privee : ce depot est public.
+private-key.pem
+*.key
+*-private*.pem
