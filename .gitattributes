@@ -1,0 +1,2 @@
+# La cle est servie telle quelle a Tesla : pas de conversion de fins de ligne.
+*.pem -text
